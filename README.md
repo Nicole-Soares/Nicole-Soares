@@ -44,9 +44,23 @@
 
 ---
 
-## 📜 Proyectos destacados
+#### 📜 Proyectos destacados
 
+* **[epersgeist-distributed-persistence](https://github.com/Nicole-Soares/epersgeist-distributed-persistence)**
+  * **Descripción:** Sistema distribuido en Kafka con diferentes bases de datos y orientado a objetos.
+  * **Stack:** `Java` · `Spring Boot` · `Kafka` · `PostgreSQL` · `MongoDB` · `Neo4J` · `Docker` · `JUnit`
 
+* **[instagram-inspired-clone](https://github.com/Nicole-Soares/instagram-inspired-clone)**
+  * **Descripción:** Aplicación inspirada en Instagram realizada para la materia Interfaces de Usuario en la UNQ.
+  * **Stack:** `React` · `React Native` · `CSS` ·  `Vite` · `Node.js` · `Express` · `JavaScript` · `REST API` 
+
+* **[unq-ui-nicole-soares-trabajo-final](https://github.com/Nicole-Soares/unq-ui-nicole-soares-trabajo-final)**
+  * **Descripción:** Trabajo práctico final para la UNQ; juego de trivia tipo Preguntados con consumo de APIs públicas.
+  * **Stack:** `React` · `Vite` · `JavaScript`
+
+* **[baratito](https://github.com/Nicole-Soares/baratito)**
+  * **Descripción:** Aplicación web enfocada en búsqueda y comparación de precios.
+  * **Stack:** `React` · `Vite` · `JavaScript`  `Java` · `Spring Boot` · `PostgreSQL` · `Scraping` · `REST API` · `Docker`
 
 ---
 
