@@ -38,7 +38,7 @@
 ## 🌿 Sobre mí
 
 - 💻 Full Stack Developer 
-- 🎓 Estudiante de la Tecnicatura en Informática en la UNQ
+- 🎓 Estudiante de la Licenciatura en Informática en la UNQ
 - ⚡ Interesada en sistemas distribuidos, backend y arquitecturas escalables
 
 
